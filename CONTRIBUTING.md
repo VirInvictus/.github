@@ -1,0 +1,2 @@
+# Contributing
+Read the project's README, AGENTS.md and specification where present. Discuss substantial changes before implementation. Keep patches focused, preserve compatibility and attribution, run relevant tests and document behavior changes. AI-assisted contributions are welcome when the contributor understands and verifies the result. Do not include secrets or private data. Project-specific instructions take precedence.

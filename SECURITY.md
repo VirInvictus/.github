@@ -1,0 +1,2 @@
+# Security policy
+Report suspected vulnerabilities privately using the affected repository's private vulnerability reporting feature, if enabled. Otherwise contact the maintainer privately via the contact links on https://github.com/VirInvictus. Do not publish exploit details, credentials or private data in issues. Include affected versions, reproduction steps and impact. Support and response times are best effort; no fixed SLA is promised.

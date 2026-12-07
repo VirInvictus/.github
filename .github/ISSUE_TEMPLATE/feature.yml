@@ -1,0 +1,11 @@
+name: Feature proposal
+description: Suggest an improvement
+body:
+  - type: textarea
+    attributes:
+      label: Problem and use case
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed solution and alternatives
